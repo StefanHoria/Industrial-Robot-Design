@@ -17,7 +17,7 @@ Design of a fixed industrial robot with a translation module (T) and a rotation 
 - Translation module T: stroke 225 mm, v<sub>max</sub> = 0.9 m/s, a<sub>max</sub> = 12.5 m/s².
 - Rotation module R: φ = 280°, ω<sub>max</sub> = 140 °/s, ε<sub>max</sub> = 490 °/s².
 
-## Work completed (stages I–IV and the assembly drawing)
+## Work completed (stages I–IV and the drawings)
 
 1. Functional and structural scheme, joint coordinate systems and workspace.
 2. Gripping analysis (friction gripping with V-jaws, μ = 0.3) and gripper selection: **SCHUNK PGN-plus-P 380-2-AS-K** (pneumatic, 26.1 kN gripping force at 6 bar); design of the V-jaws.
@@ -27,6 +27,7 @@ Design of a fixed industrial robot with a translation module (T) and a rotation 
 6. Detailed design of the rotation module R: load cycle from the simulation, harmonic reducer **HDUC 50, i = 120**, servomotor **Festo EMMT-AS-100-M** with brake, crossed roller bearing **INA SX01 1848**, bolted joints; 3D model version 1 in CATIA V5 and updated dynamic model; all components re-checked with the version 1 loads. Improved V-jaws for version 1: 5.7 kg instead of 13.2 kg, with the same 90° V and rubber pads, mounted on the gripper with the catalogue interface (M20 screws, Ø28 centering sleeves). Design of the gripper – module II link: a horizontal aluminium arm bolted under the hub, carrying the gripper under its free end (centering, dowel pins and bolted joints checked on the version 1 load cycle); ribbed angle bracket between modules T and R; gripper re-modelled with its catalogue mounting interfaces.
 7. Detailed design of the translation module T: U-section aluminium body cantilevered from the wall, ball screw **THK SBK3220** (lead 20 mm) driven directly by the servomotor **Festo EMMT-AS-100-L** with brake through a **R+W BK2/60** bellows coupling, fixed bearing **ZKLN2557-2Z** and floating bearing 16005, guide with two rails and four **INA RUE35** roller carriages mounted upside down; component choice on the version 1 load cycle and re-check on the version 2 cycle. Bolted link between the sled and the R module angle bracket, and a new base: a welded S355 wall bracket with ribs, carrying the module body on a 345 mm support plate and anchored with six M20 anchors. 3D model version 2 in CATIA V5 (no interferences over the whole stroke) and updated dynamic model.
 8. Assembly drawing in CATIA Drafting (extended A0, scale 1:2): main section A-A through the plane of symmetry, with the purchased and solid parts left unsectioned, side view, top view and section B-B through the guide; overall, interface and mounting dimensions, item numbers, parts list with 38 items, title block, technical data and assembly notes.
+9. Detail drawings in CATIA Drafting for one part of each group: the module T sled (A1, 1:1), the module R output hub (A2, 1:1) and the L3 arm (A1, 1:1), with sections, fits (H7, h6), geometric tolerances to datums, surface roughness, material and manufacturing notes.
 
 ## Key results
 
@@ -84,7 +85,7 @@ The report also lists the requirements this solution does not fully meet: effici
 | [`Ghid.10.1 Memoriu tehnic PrRo Stefan Horia.pdf`](Ghid.10.1%20Memoriu%20tehnic%20PrRo%20Stefan%20Horia.pdf) (`.docx`) | technical report (in Romanian) |
 | `schema_functionla.jpg` | functional scheme of the robot |
 | `CATIA/` | parts (`.CATPart`) and assemblies (`.CATProduct`); main assemblies: `Robot_v2.CATProduct` (current), `Robot_v1.CATProduct`, `Robot_v0.CATProduct`; translation module: `Modul_T1.CATProduct`; rotation module: `Modul_R1.CATProduct` |
-| `CATIA/desene/` | assembly drawing `Desen_ansamblu_Robot_v2.CATDrawing` and its PDF (uses the helper assemblies `Desen_Robot_v2_sectionat` / `_nesectionat`) |
+| `CATIA/desene/` | assembly drawing `Desen_ansamblu_Robot_v2` (uses the helper assemblies `Desen_Robot_v2_sectionat` / `_nesectionat`) and detail drawings `Desen_executie_*` (sled, hub, arm), as CATDrawing and PDF |
 | `CATIA/STEP/` | STEP export of all parts and assemblies (opens in any CAD software) |
 | `CATIA/imagini/` | images of the parts and of the robot |
 | `MATLAB/robot_v0_sim.slx` | Simscape Multibody model (uses the motion-law function `lege_trapez.m`) |
@@ -105,7 +106,7 @@ CATIA V5-6R2022 · MATLAB R2026b, Simulink, Simscape Multibody · Microsoft Word
 
 ## Status
 
-Work in progress – stages I–IV completed and the assembly drawing done. Next: detail drawings and the project presentation.
+Work in progress – stages I–IV completed, assembly and detail drawings done. Next: the project presentation.
 
 ## Author
 
