@@ -29,3 +29,7 @@
 !/MATLAB/ver2/robot_v2_sim.slx
 !/MATLAB/ver2/lege_trapez.m
 !/MATLAB/ver2/imagini/
+!/CATIA/desene/
+/CATIA/desene/*
+!/CATIA/desene/*.CATDrawing
+!/CATIA/desene/*.pdf

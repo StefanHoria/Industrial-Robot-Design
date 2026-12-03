@@ -17,7 +17,7 @@ Proiectarea unui robot industrial fix, cu un modul de translație (T) și un mod
 - Modulul de translație T: cursa 225 mm, v<sub>max</sub> = 0,9 m/s, a<sub>max</sub> = 12,5 m/s².
 - Modulul de rotație R: φ = 280°, ω<sub>max</sub> = 140 °/s, ε<sub>max</sub> = 490 °/s².
 
-## Ce s-a realizat (vizele I–IV)
+## Ce s-a realizat (vizele I–IV și desenul de ansamblu)
 
 1. Schema funcțională și structurală, sistemele de coordonate ale cuplelor și spațiul de lucru.
 2. Analiza prinderii (prindere prin frecare, cu bacuri în V, μ = 0,3) și alegerea prehensorului: **SCHUNK PGN-plus-P 380-2-AS-K** (pneumatic, forță de strângere 26,1 kN la 6 bar); proiectarea bacurilor în V.
@@ -26,6 +26,7 @@ Proiectarea unui robot industrial fix, cu un modul de translație (T) și un mod
 5. Modelul dinamic în **MATLAB / Simulink – Simscape Multibody (SimMechanics)**, construit din piesele CATIA: legi de mișcare trapezoidale, forțele și momentele din cuple, validare față de CATIA și de calculul analitic.
 6. Proiectarea detaliată a modulului de rotație R: ciclul de încărcare din simulare, reductorul armonic **HDUC 50, i = 120**, servomotorul **Festo EMMT-AS-100-M** cu frână, rulmentul cu role încrucișate **INA SX01 1848**, legăturile cu șuruburi; modelul 3D versiunea 1 în CATIA V5 și modelul dinamic actualizat; toate componentele reverificate cu încărcările ver. 1. Bacuri în V îmbunătățite pentru ver. 1: 5,7 kg în loc de 13,2 kg, cu același V de 90° și aceleași garnituri, prinse pe prehensor după interfața din catalog (șuruburi M20, bucșe de centrare Ø28). Proiectarea legăturii prehensor – modul II: braț orizontal din aluminiu prins sub butuc, cu prehensorul fixat sub capătul liber (centrare, știfturi și asamblări cu șuruburi verificate pe ciclul de încărcare ver. 1); colțar cu nervuri între modulele T și R; prehensorul remodelat cu interfețele de montare din catalog.
 7. Proiectarea detaliată a modulului de translație T: corp din aluminiu cu secțiune U, în consolă de la perete, șurub cu bile **THK SBK3220** (pasul 20 mm) antrenat direct de servomotorul **Festo EMMT-AS-100-L** cu frână, prin cuplajul cu burduf **R+W BK2/60**, lagăr principal **ZKLN2557-2Z** și lagăr liber 16005, ghidaj cu două rigle și patru sănii cu role **INA RUE35**, montate inversat; componentele alese pe ciclul de încărcare ver. 1 și reverificate pe ciclul ver. 2. Legătura cu șuruburi dintre sanie și colțarul modulului R și o bază nouă: consolă sudată din oțel S355, cu nervuri, care susține corpul modulului pe o placă de 345 mm și se fixează în perete cu șase ancore M20. Modelul 3D versiunea 2 în CATIA V5 (fără interferențe pe toată cursa) și modelul dinamic actualizat.
+8. Desenul de ansamblu în CATIA Drafting (A0 extins, scara 1:2): secțiunea principală A-A prin planul de simetrie, cu piesele cumpărate și cele pline nesecționate, vederea din dreapta, vederea de sus și secțiunea B-B prin ghidaj; cote de gabarit, de legătură și de montaj, numere de poziție, tabel de componență cu 38 de poziții, indicator, caracteristici și condiții tehnice.
 
 ## Rezultate principale
 
@@ -83,6 +84,7 @@ Memoriul semnalează și cerințele pe care soluția nu le îndeplinește comple
 | [`Ghid.10.1 Memoriu tehnic PrRo Stefan Horia.pdf`](Ghid.10.1%20Memoriu%20tehnic%20PrRo%20Stefan%20Horia.pdf) (`.docx`) | memoriul tehnic |
 | `schema_functionla.jpg` | schema funcțională a robotului |
 | `CATIA/` | piesele (`.CATPart`) și ansamblele (`.CATProduct`); ansamblele principale: `Robot_v2.CATProduct` (actual), `Robot_v1.CATProduct`, `Robot_v0.CATProduct`; modulul de translație: `Modul_T1.CATProduct`; modulul de rotație: `Modul_R1.CATProduct` |
+| `CATIA/desene/` | desenul de ansamblu `Desen_ansamblu_Robot_v2.CATDrawing` și PDF-ul lui (folosește ansamblele ajutătoare `Desen_Robot_v2_sectionat` / `_nesectionat`) |
 | `CATIA/STEP/` | exportul STEP al tuturor pieselor și ansamblelor (se deschide în orice program CAD) |
 | `CATIA/imagini/` | imagini ale pieselor și ale robotului |
 | `MATLAB/robot_v0_sim.slx` | modelul Simscape Multibody (folosește funcția legii de mișcare `lege_trapez.m`) |
@@ -103,7 +105,7 @@ CATIA V5-6R2022 · MATLAB R2026b, Simulink, Simscape Multibody · Microsoft Word
 
 ## Stadiul proiectului
 
-În lucru – vizele I–IV din VI sunt finalizate. Urmează: desenul de ansamblu, desenele de execuție și prezentarea proiectului.
+În lucru – vizele I–IV sunt finalizate, iar desenul de ansamblu este gata. Urmează: desenele de execuție și prezentarea proiectului.
 
 ## Autor
 
